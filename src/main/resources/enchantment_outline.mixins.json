@@ -1,0 +1,27 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "com.outline.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"client": [
+		"armor.EquipmentLayerRendererMixin",
+		"armor.ModelPartAccessorMixin",
+		"armor.ModelPartCubeAccessorMixin",
+		"item.FeatureRenderDispatcherMixin",
+		"item.ItemFeatureRendererMixin",
+		"item.ItemInHandRendererMixin",
+		"item.ItemModelResolverMixin",
+		"item.ItemStackRenderStateMixin",
+		"item.ItemTransformMixin",
+		"item.PictureInPictureRendererMixin",
+		"item.SubmitNodeCollectionMixin",
+		"tool.ShieldSpecialRendererMixin",
+		"tool.ThrownTridentRenderStateMixin",
+		"tool.ThrownTridentRendererMixin",
+		"tool.TridentSpecialRendererMixin",
+		"world.LevelRendererMixin"
+	]
+}

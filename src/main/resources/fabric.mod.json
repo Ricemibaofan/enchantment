@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "enchantment_outline",
+	"version": "${version}",
+	"name": "Enchantment Outline",
+	"description": "Draws a bright, configurable glow outline around enchanted items in hand, in the inventory, on the ground, and around worn enchanted armor. Fully client-side.",
+	"authors": [
+		"Outline"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/enchantment_outline/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.outline.client.EnchantmentOutlineClient"
+		],
+		"modmenu": [
+			"com.outline.client.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		"enchantment_outline.mixins.json",
+		"enchantment_outline_punchy.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
